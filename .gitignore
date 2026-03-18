@@ -1,0 +1,81 @@
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# General
+.idea/
+.vscode/
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.metadata
+.packages
+
+# Android
+.gradle/
+app/src/main/assets/flutter_assets/
+**/android/captures/
+**/android/gradle/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/key.properties
+**/android/build/
+**/android/.gradle/
+
+# iOS
+**/ios/Pods/
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+**/ios/Runner.xcworkspace/
+**/ios/Runner.xcworkspace/contents.xcworkspacedata
+**/ios/Runner.xcworkspace/xcshareddata/
+**/ios/Runner.xcodeproj/
+**/ios/Runner.xcodeproj/project.xcworkspace/
+**/ios/Flutter/App.framework
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/Debug.xcconfig
+**/ios/Flutter/Release.xcconfig
+**/ios/Flutter/Generated.xcconfig
+
+# Web
+**/web/build/
+
+# Windows
+**/windows/flutter/generated_plugins.cmake
+**/windows/runner/Debug/
+**/windows/runner/Profile/
+**/windows/runner/Release/
+**/windows/runner/flutter_window.cpp
+**/windows/runner/utils.cpp
+**/windows/runner/generated_config.h
+**/windows/runner/flutter_window.h
+**/windows/runner/utils.h
+**/windows/runner/win32_window.cpp
+**/windows/runner/win32_window.h
+
+# Linux
+**/linux/flutter/generated_plugins.cmake
+**/linux/runner/Debug/
+**/linux/runner/Profile/
+**/linux/runner/Release/
+
+# macOS
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/Flutter-Debug.xcconfig
+**/macos/Flutter/Flutter-Release.xcconfig
+**/macos/Pods/
+**/macos/Runner.xcworkspace/
+**/macos/Runner.xcodeproj/
